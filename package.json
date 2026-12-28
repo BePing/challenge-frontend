@@ -12,27 +12,27 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
-    "@nuxt/eslint": "^1.8.0",
-    "@vueuse/core": "^13.6.0",
+    "@nuxt/eslint": "^1.17.0",
+    "@vueuse/core": "^13.9.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "eslint": "^9.33.0",
     "lucide-vue-next": "^0.539.0",
     "nuxt": "^4.0.3",
     "radix-vue": "^1.9.17",
-    "reka-ui": "^2.4.1",
-    "shadcn-nuxt": "^2.2.0",
-    "tailwind-merge": "^3.3.1",
+    "reka-ui": "^2.13.0",
+    "shadcn-nuxt": "^2.9.0",
+    "tailwind-merge": "^3.7.3",
     "tailwindcss-animate": "^1.0.7",
     "vue": "^3.5.18",
-    "vue-router": "^4.5.1"
+    "vue-router": "^4.6.5"
   },
   "devDependencies": {
     "@nuxt/eslint-config": "^1.8.0",
     "@nuxtjs/tailwindcss": "^6.14.0",
     "autoprefixer": "^10.4.21",
-    "tailwindcss": "^3.4.17",
-    "typescript": "^5.9.2",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.9.3",
     "vitest": "^4.0.0"
   },
   "overrides": {
