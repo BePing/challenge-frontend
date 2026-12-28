@@ -31,6 +31,12 @@ jobs:
           curl -fsSL --retry 10 --retry-all-errors --retry-delay 1 -o page.html http://localhost:3000/
           grep -q 'id="__nuxt"' page.html
           docker logs site
+      - name: The site loads nothing from Google Fonts
+        run: |
+          docker cp site:/app/.output output
+          if grep -rlE 'fonts\.(googleapis|gstatic)\.com' page.html output; then
+            exit 1
+          fi
       - name: No critical flaw that already has a fix
         env:
           VERSION: 0.77.0
